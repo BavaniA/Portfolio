@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BAVANI A | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Inter', sans-serif;
+  background:linear-gradient(135deg,#fde2e4,#f8cdda,#fbc2eb);
+  min-height:100vh;
+  color:#2b2b2b;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  color:#7a1c3f;
+}
+
+.hero h1{
+  font-family:'Playfair Display', serif;
+  font-size:3.2rem;
+  animation:fadeUp 1.2s ease;
+}
+
+.hero p{
+  margin-top:10px;
+  font-size:1.2rem;
+}
+
+.hero span{
+  margin-top:6px;
+  font-size:0.95rem;
+  opacity:0.85;
+}
+
+/* NAV */
+.nav{
+  position:sticky;
+  top:0;
+  background:rgba(255,255,255,0.95);
+  backdrop-filter:blur(12px);
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:14px;
+  z-index:10;
+}
+
+.nav a{
+  text-decoration:none;
+  color:#c0266d;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.nav a:hover{
+  color:#ec4899;
+}
+
+/* CARD */
+.card{
+  max-width:950px;
+  margin:70px auto;
+  padding:40px;
+  background:rgba(255,255,255,0.95);
+  border-radius:22px;
+  box-shadow:0 30px 60px rgba(0,0,0,0.15);
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card:hover h2,
+.card:hover h3,
+.card:hover p,
+.card:hover li,
+.card:hover span{
+  color:#c0266d;
+}
+
+/* HEADINGS */
+.card h2{
+  font-family:'Playfair Display', serif;
+  margin-bottom:20px;
+  color:#7a1c3f;
+}
+
+/* EDUCATION */
+.edu{
+  padding:18px 0;
+  border-bottom:1px solid #ddd;
+}
+
+.edu:last-child{
+  border:none;
+}
+
+/* SKILLS */
+.skills{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:15px;
+}
+
+.skills li{
+  list-style:none;
+  padding:14px;
+  background:#fff0f6;
+  border-radius:14px;
+  box-shadow:0 12px 25px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+
+.skills li:hover{
+  background:#ec4899;
+  color:#fff;
+}
+
+/* LINKS */
+.links a{
+  margin-right:15px;
+  text-decoration:none;
+  color:#c0266d;
+  font-weight:500;
+  transition:0.3s;
+}
+
+.links a:hover{
+  color:#ec4899;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:30px;
+  color:#7a1c3f;
+  font-size:0.9rem;
+}
+
+/* ANIMATION */
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(40px);
+  }
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <h1>BAVANI A</h1>
+  <p>Fresher Web Developer</p>
+  <span>HTML • CSS • JavaScript • React</span>
+</header>
+
+<nav class="nav">
+  <a href="#about">Profile</a>
+  <a href="#education">Education</a>
+  <a href="#skills">Skills</a>
+  <a href="#experience">Experience</a>
+  <a href="#projects">Project</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about" class="card">
+  <h2>Profile</h2>
+  <p>
+    To begin my career as a Web Developer where I can contribute my knowledge of
+    front-end technologies and passion for design to deliver innovative and
+    efficient web solutions.
+  </p>
+</section>
+
+<section id="education" class="card">
+  <h2>Education</h2>
+
+  <div class="edu">
+    <h3>BCA</h3>
+    <p>Sri Meenakshi Government Arts College for Women, Madurai</p>
+    <span>2020 – 2023 | 80%</span>
+  </div>
+
+  <div class="edu">
+    <h3>12th Standard</h3>
+    <p>Government Higher Secondary School, Aviyur</p>
+    <span>2019 – 2020 | 64.3%</span>
+  </div>
+
+  <div class="edu">
+    <h3>10th Standard</h3>
+    <p>Government Higher Secondary School, Aviyur</p>
+    <span>2017 – 2018 | 78.3%</span>
+  </div>
+</section>
+
+<section id="skills" class="card">
+  <h2>Technical Skills</h2>
+  <ul class="skills">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+    <li>React</li>
+    <li>PHP</li>
+    <li>MySQL</li>
+  </ul>
+</section>
+
+<section id="experience" class="card">
+  <h2>Work Experience</h2>
+  <h3>Graphic Design Supporter – S3 Technologies, Madurai</h3>
+  <p>
+    Created digital and marketing content using Canva, designed social media
+    creatives, maintained brand consistency and supported senior designers.
+  </p>
+</section>
+
+<section id="projects" class="card">
+  <h2>Project</h2>
+  <h3>Orphanage Helping System</h3>
+  <p>
+    Developed a system to manage orphanage donations and volunteer activities with
+    transparent tracking and centralized management.
+  </p>
+</section>
+
+<section id="contact" class="card">
+  <h2>Contact</h2>
+  <p>Email: <strong>bavani052003@gmail.com</strong></p>
+  <p>Phone: <strong>6379895485</strong></p>
+  <div class="links">
+    <a href="https://github.com/BavaniA" target="_blank">GitHub</a>
+    <a href="https://www.linkedin.com/in/bavani-arumugam-6948513a6" target="_blank">LinkedIn</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Bavani A | Soft Pink Professional Portfolio
+</footer>
+
+</body>
+</html>
+
+
+
+
+
+
